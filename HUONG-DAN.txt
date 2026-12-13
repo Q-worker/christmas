@@ -1,0 +1,17 @@
+THIỆP GIÁNG SINH 3D
+
+1. Mở qua-giang-sinh.html bằng Chrome hoặc Edge khi có mạng để tải Three.js và phông chữ.
+2. Chạm cây thông ở bảng số để chọn ảnh bìa. Nhập 2512.
+3. Chọn Thêm ảnh, chọn tối đa 8 ảnh JPG hoặc PNG. Ảnh được nén trong trình duyệt.
+   Nếu chọn từng tấm, tấm thứ 9 sẽ thay tấm đầu. Ô còn trống hiện trái tim.
+4. Trước khi tải lại trang, chọn Xuất thiệp ở góc trên. Có thể nhập mã trong bản xem trước.
+5. Bấm Tải thiệp HTML. Gửi đúng file Giang-sinh-tang-ban.html vừa tải trong thư mục Downloads
+   dưới dạng tệp đính kèm. Nếu bị chặn, mở mục Nếu trình duyệt chặn tải và lưu mã bằng VS Code.
+6. Người nhận tải tệp về và mở bằng trình duyệt có Internet. Nếu muốn gửi link, đổi tên
+   bản vừa tải thành index.html và đưa vào thư mục gốc của trang web tĩnh của bạn.
+
+SỬA SOURCE
+Mở qua-giang-sinh.html trong VS Code. Tìm PASSWORD để đổi mã bốn số, GIFT_LETTER để
+sửa thư trong hộp quà, MESSAGES để sửa lời chúc từng ảnh, bulbColors để đổi màu đèn.
+Lưu UTF-8, mở lại bản nguồn, chọn ảnh và xuất lại. Mật mã chỉ là hiệu ứng mở thiệp.
+Người có file hoặc đường dẫn có thể xem ảnh và mã trong source.
